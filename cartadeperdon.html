@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💌 Carta especial para princesa 💌</title>
+
+<!-- FUENTE -->
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to top, #ffd6e0, #fff0f5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: "Grandstander", cursive;
+    position: relative;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 1.6em;
+    color: #8c21c5;
+    text-shadow: 0 0 8px #fff;
+    margin-bottom: 15px;
+    animation: bounce 1.5s infinite alternate;
+  }
+
+  @keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+  }
+
+  .envelope {
+    width: 480px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    z-index: 10;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.25));
+    margin-top: 10px;
+  }
+
+  .envelope:hover {
+    transform: scale(1.08);
+  }
+
+  #arrow-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .arrow-text {
+    color: #8c21c5;
+    font-weight: 600;
+    font-size: 1.1em;
+    margin-top: 15px;
+    animation: fadeIn 2s ease-in-out infinite alternate;
+  }
+
+  .arrow {
+    font-size: 2.5em;
+    color: #8c21c5;
+    animation: arrowMove 1.2s infinite alternate;
+    margin-top: 5px;
+  }
+
+  @keyframes arrowMove {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(10px); }
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0.5; }
+    100% { opacity: 1; }
+  }
+
+  .letter {
+    display: none;
+    background-color: #fff;
+    background-image:
+      linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+    width: 520px;
+    max-width: 90%;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+    text-align: center;
+    animation: slideUp 1s ease;
+    position: relative;
+    z-index: 2;
+    line-height: 1.6;
+    font-size: 1.3em;
+    margin: auto;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 24px;
+    animation: floatUp 7s linear infinite;
+    opacity: 0.9;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-120vh) scale(0.5); opacity: 0; }
+  }
+
+  .signature {
+    text-align: right;
+    margin-top: 30px;
+    font-style: italic;
+  }
+
+  .date {
+    text-align: right;
+    color: #999;
+    font-size: 0.85em;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h2 id="instruction">💌 Carta especial para mi princesa 💌</h2>
+
+<div id="arrow-container">
+  <div class="arrow-text">Princesa preciona el sobre para abrir la carta</div>
+  <div class="arrow">⬇️</div>
+</div>
+
+<img src="https://goo.su/KLXC" 
+     alt="Sobre de carta" 
+     class="envelope" 
+     id="envelope"
+     onclick="openEnvelope()">
+
+<audio id="bg-music" src="https://foldr.space/d/Alvaro%20Diaz%20-%20Yoko%20(Official%20Video).mp3" loop></audio>
+
+<div class="letter" id="letter">
+  <div class="date">Lunes, 24 de noviembre del 2025</div>
+  <p>
+
+    Querida Kimberly,  
+    <br><br>
+    ¿Puedes darme una oportunidad más?  
+    Te sigo amando enserio, y eso nadie lo va cambiar y no me rendire enserio, te sigo queriendo como yoko, si, no te miento no la he pasado bien, y te extraño y por favor puedes contestarme los mensajes es mucho pedir que me contestes los mensajes?,  por favor contestame los mensajes y si esto aun no hace que me contestes los mensajes seguire y seguire escribiendote.
+    <br><br>
+
+    Eres una niña increible y no me digas que te olvide o que deje todo atras, crees que dejare todo lo que hice contigo atras?, no para nada,te quiero un monton, te quiero hasta con los defectos que dices que tienes, yo no te veo ningun defecto, si me lo has dicho no pienso regresar, si tu piensas eso, yo pienso en que nunca me ire, yo te amo enserio, crees que si no te amara no estuviera de rogon?, no te quiero perderte, quiero demostrarte que puedo cambiar si necesitas que deje de hacer unas cosas que te molestan las dejo de hacer pero solo dimelo, quiero escucharte quiero entenderte, dejame entenderte mas, te conozco, y aun que no lo creas siento que mas de algun mensaje que te he mandado te alegrado el dia y seguire haciendo lo que he estado haciendo en whatsApps.
+    <br><br>
+    Por favor puedes contestarme los mensajes?, se que no has estado bien, no lo digo porque decidiste irte si no que ayer estabas despierta muy noche, cuando estas despierta muy noche es porque pasa algo, sea lo que sea que a sucedio dimelo, te quiero escuchar, o tambien puede ser que estabas haciendo alguna tarea y por eso estabas despierta, por favor puedes contestarme los mensajes, y si esto aun no hace que me contestes seguire haciendo cualquier cosa para que me contestes los mensajes, tal vez le baje un poco te escribire en ciertas horas porque aja no quiero molestarte demasiado con tantos mensajes mios, tienes tu vida y pasas ocupada, pero que te seguire escribiendo lo seguire haciendo, solo por favor quiero saber como estas y como te sientes es todo, es tan dificil que me digas eso? o que me conteste eso?.
+    <br><br>
+    Oye princesa yo te amo, y yo se que cometi errores, pero enserio creeme si tengo confianza en ti, desde que me dijiste que pensabasque yo no tenia confianza en ti, luego  te decia la cosa mas minimas y te contaba con detalle lo que hacia o lo que me pasaba antes porque no te queira que te molestaras, porque si no me cuido a veces o ando distraido y no pienso en mi salud y se que eso no te haga, o a veces que veias mal no te decia nada porque no que te pusieras mal pero tenias razón eso no era correcto lo que hacia, te tengo que decir y me he estado cuidando de verdad, amo hacer todo lo que hago para ti, no veo haciendo esto con alguien mas, porque tu sacaste ese lado de mi, y no quiero a nadie mas, por que eso es muy tuyo, y a veces me pregunto porque a ti te resulta mas facil dejarme ignorado y yo no puedo, ya se que me dijiste no me amas, pero no lo creo, se que hay una parte de ti que dice eso y la otra lo contradice, y si parece muy exagerado todo lo que te estoy diciendo o hacieno que soy  un niño que no puede superarte, y crees que no te supero porque por primera vez me enamore, no es asi,no te puedo superar porque eres la primera persona con pude sentir conexión, y tu misma me dijiste que tienes miedo que las personas lleguen a tu vida y te lastimen, se que te he lastimado, y no sabes como me odio por haberte lastimado, sabes a que vine, recuerdas cuando te decia que ibas a tener tu Peter, tu eres sufuciente buena como novia, como amiga, y como mejor amiga, y te mereces todo el mundo y yo no vengo a jugar contigo, crees que vine a declararme a ti solo por unos meses?, o porque quiero ver que es tener una novia, no, no fue por eso, si no que fue porque me enamore de ti, porque quiero demostrarte que vales, que tambien puedes sentir que si existen las relaciones de pelicula de Kdramas, quiero seguir demostrandote lo que mucho que te amo, lo que puedo hacer por ti, si se que a veces no tengo nada que darte, pero siempre busco o hago algo para darte un detellito, crees que alguien mas conoce mi lado cursi, tu me sacaste ese lado cursi, he hecho muchas cosas que nunca pense que haria y las hice contigo, y amo saber que lo que hecho contigo a sido a tu lado, es verdad no soy perfecto, cometo errores, me equivico, he fallado, no soy bueno, por primera vez senti que hacia feliz alguien, crees que llorar al llegar de la  casa despues de tener un dia contigo a tu lado, y recordar todo lo que hice contigo, es bonito, si estoy llorando mientras escribo esto y no lo digo porque veas que lloro, si no que lloro porque soy sensible cuando algo bonito me sucede, y lo mas bonito que me ha sucedido este año eres tu, y que mas puedo pedir ya lo tengo todo, eres tu, amo pasar a tu lado, se que a veces me comporto como los demas, pero no quiero ser como los demas, siempre que te doy algo siempre hago algo para que sea muy mio, si veo algo en internet para mandarte me rebusco a como editarlo y darmle un pequeño detallito, cada palabra que te he escrito en instagram, whatsApps, Tik tok, en el correo, en papel, en cartas, dicho en persona, en audios, en cartas diguitales, en cada palabra en persona, en cada beso, abrazo ha sido sincero, y yo nunca he perdido el interes en ti, y no pienses eso, porque no ha sido asi, TE AMO CON TODO MI CORAZÓN Y QUIERO SEGUIR ESTANDO A TU LADO 🤍, eres la conexión que no quiero perder.
+    <br><br>
+    No solo en peliculas hay amores bonitos, y yo quiero hacer que sientas que si vales la pena, porque todos quiero demostrarte que si lo vales, eres buena como novia, VALES LA PENA, CADA SEGUNDO A TU LADO LO VALE, LO VALES, TU LO VALES, SOY UN TONTO MEJOR UN ESTUPIDO QUE SE EQUIVOCA, pero quiero cambiar y lo hare y lo estoy haciendo no quiero que te vayas, todo es mejor a tu lado, eres la princesa que no tiene Disney, y si tengo que hacer lo imposible para que te vuelvas a enamorar lo hare, y si tengo que volver a ganarme tu confianza lo hare, porque por ti, hago lo que sea, y nunca me arrepentire de haberte conocido, eres tesorito, y tu estuviste en mis momentos en que no sabia que hacer, amo tu compañia y amo que seas la mejor de este mundo, yo quiero estar a tu lado, quiero verte triunfar, quiero seguir estando a tu lado, juntitos y poder despertar a tu lado, eres una buena niña, buena hija, buena novia, buena amiga eres buena persona TE AMO MI PRINCES, MI TOMATITO, MI REINA, ERES UNICA Y NO HAY NADIE COMO TU 💗
+  </p>
+
+  <div class="signature">
+    Con amor,<br>
+    <strong>El niño que quiere seguir a tu lado 💗</strong>
+  </div>
+</div>
+
+<script>
+function openEnvelope() {
+  const envelope = document.getElementById('envelope');
+  const letter = document.getElementById('letter');
+  const arrowContainer = document.getElementById('arrow-container');
+  const text = document.getElementById('instruction');
+
+  document.getElementById("bg-music").play();
+
+  envelope.style.transform = "scale(0.8)";
+  envelope.style.opacity = "0";
+  text.style.display = "none";
+  arrowContainer.style.display = "none";
+
+  setTimeout(() => {
+    envelope.style.display = "none";
+    letter.style.display = "block";
+    startInfiniteHearts();
+  }, 600);
+}
+
+function startInfiniteHearts() {
+  setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.textContent = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (16 + Math.random() * 26) + "px";
+    heart.style.animationDuration = (6 + Math.random() * 4) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 10000);
+  }, 200);
+}
+</script>
+
+</body>
+</html>
